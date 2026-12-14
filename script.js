@@ -16,6 +16,8 @@ const translations = {
     "hero.location": "Padang / Batam, Indonesia",
     "hero.badgeAvail": "Siap berkontribusi",
     "hero.scroll": "Scroll",
+    "band.kicker": "Membangun dengan presisi & kepedulian",
+    "band.title": 'Menghubungkan <span class="text-gradient">infrastruktur</span> dan pengalaman digital',
 
     "about.eyebrow": "Tentang Saya",
     "about.title": 'Membangun solusi yang <span class="text-gradient">andal &amp; bermakna</span>',
@@ -123,6 +125,10 @@ const translations = {
     "hero.location": "Padang / Batam, Indonesia",
     "hero.badgeAvail": "Open to opportunities",
     "hero.scroll": "Scroll",
+    "band.kicker": "Building with precision & care",
+    "band.title": 'Bridging <span class="text-gradient">infrastructure</span> and digital experience',
+    "band.kicker": "Membangun dengan presisi & kepedulian",
+    "band.title": 'Menghubungkan <span class="text-gradient">infrastruktur</span> dan pengalaman digital',
 
     "about.eyebrow": "About Me",
     "about.title": 'Building solutions that are <span class="text-gradient">reliable &amp; meaningful</span>',
@@ -281,6 +287,37 @@ const observer = new IntersectionObserver((entries) => {
 }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
 revealEls.forEach(el => observer.observe(el));
+
+/* ============ PARALLAX ============ */
+function initParallax() {
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const items = Array.from(document.querySelectorAll('[data-parallax]'));
+  if (reduce || items.length === 0) return;
+
+  let ticking = false;
+  function update() {
+    ticking = false;
+    const vh = window.innerHeight;
+    items.forEach(el => {
+      const speed = parseFloat(el.dataset.parallax) || 0.1;
+      const rect = el.getBoundingClientRect();
+      if (rect.bottom < -80 || rect.top > vh + 80) return;
+      const center = rect.top + rect.height / 2 - vh / 2;
+      const move = -center * speed * 0.35;
+      el.style.transform = `translate3d(0, ${move.toFixed(2)}px, 0)`;
+    });
+  }
+  function onScroll() {
+    if (!ticking) {
+      requestAnimationFrame(update);
+      ticking = true;
+    }
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', onScroll);
+  update();
+}
+initParallax();
 
 /* ============ ACTIVE NAV LINK ============ */
 const sections = document.querySelectorAll('section[id]');

@@ -45,9 +45,12 @@
     <!-- HERO -->
     <section class="hero" id="home">
       <div class="hero-bg" aria-hidden="true">
-        <span class="glow glow-1"></span>
-        <span class="glow glow-2"></span>
-        <span class="grid-overlay"></span>
+        <span class="glow glow-1" data-parallax="0.18"></span>
+        <span class="glow glow-2" data-parallax="-0.12"></span>
+        <span class="grid-overlay" data-parallax="0.06"></span>
+        <span class="hero-orb hero-orb-1" data-parallax="0.28"></span>
+        <span class="hero-orb hero-orb-2" data-parallax="-0.16"></span>
+        <span class="hero-ring" data-parallax="0.10"></span>
       </div>
       <div class="container hero-inner">
         <div class="hero-text">
@@ -92,11 +95,11 @@
             <div class="portrait-wrap">
               <img src="assets/profile.jpg" alt="Foto profil Rival Dinalis" class="portrait" width="800" height="1000" fetchpriority="high">
             </div>
-            <div class="portrait-badge badge-top">
+            <div class="portrait-badge badge-top" data-parallax="0.07">
               <span class="badge-num">3.52</span>
               <span class="badge-label">IPK / GPA</span>
             </div>
-            <div class="portrait-badge badge-bottom">
+            <div class="portrait-badge badge-bottom" data-parallax="-0.05">
               <span class="badge-dot"></span>
               <span class="badge-label" data-i18n="hero.badgeAvail">Siap berkontribusi</span>
             </div>
@@ -302,6 +305,26 @@
               </ul>
             </div>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PARALLAX BAND -->
+    <section class="parallax-band" aria-label="Highlight">
+      <div class="parallax-band-bg" aria-hidden="true">
+        <span class="band-glow band-glow-1" data-parallax="0.14"></span>
+        <span class="band-glow band-glow-2" data-parallax="-0.10"></span>
+        <span class="band-grid" data-parallax="0.05"></span>
+        <span class="band-ring" data-parallax="0.18"></span>
+      </div>
+      <div class="container parallax-band-inner">
+        <p class="band-kicker reveal" data-i18n="band.kicker">Membangun dengan presisi &amp; kepedulian</p>
+        <h2 class="band-title reveal" data-i18n-html="band.title">Menghubungkan <span class="text-gradient">infrastruktur</span> dan pengalaman digital</h2>
+        <div class="band-chips reveal">
+          <span class="band-chip">IT Support</span>
+          <span class="band-chip">Network</span>
+          <span class="band-chip">Web Development</span>
+          <span class="band-chip">System Admin</span>
         </div>
       </div>
     </section>
