@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rival Dinalis ? IT Support & System Administrator | Web / Front-End Developer. Portofolio profesional.">
+  <meta property="og:title" content="Rival Dinalis ? Portfolio">
+  <meta property="og:description" content="IT Support & System Administrator | Web / Front-End Developer">
+  <meta property="og:type" content="website">
+  <title>Rival Dinalis | Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#home" aria-label="Beranda">
+        <span class="brand-mark">RD</span>
+        <span class="brand-name">Rival Dinalis</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-menu" id="navMenu" aria-label="Navigasi utama">
+        <a href="#about" class="nav-link" data-i18n="nav.about">Tentang</a>
+        <a href="#skills" class="nav-link" data-i18n="nav.skills">Keahlian</a>
+        <a href="#experience" class="nav-link" data-i18n="nav.experience">Pengalaman</a>
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Proyek</a>
+        <a href="#education" class="nav-link" data-i18n="nav.education">Pendidikan</a>
+        <a href="#contact" class="nav-link nav-link--cta" data-i18n="nav.contact">Kontak</a>
+        <div class="lang-switch" aria-label="Language switch">
+          <button class="lang-btn active" data-lang="id">ID</button>
+          <span class="lang-sep">/</span>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="glow glow-1"></span>
+        <span class="glow glow-2"></span>
+        <span class="grid-overlay"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow reveal">
+            <span class="eyebrow-line"></span>
+            <span data-i18n="hero.eyebrow">Portofolio Profesional</span>
+          </p>
+          <h1 class="hero-title reveal">
+            <span class="hero-greet" data-i18n="hero.greet">Halo, saya</span>
+            <span class="hero-name">Rival <span class="text-gradient">Dinalis</span></span>
+          </h1>
+          <p class="hero-role reveal">
+            <span class="role-badge">IT Support &amp; System Administrator</span>
+            <span class="role-sep" aria-hidden="true"></span>
+            <span class="role-badge">Web / Front-End Developer</span>
+          </p>
+          <p class="hero-desc reveal" data-i18n="hero.desc">
+            Lulusan D4 Teknologi Rekayasa Perangkat Lunak dengan fondasi kuat di infrastruktur TI dan pengembangan web. Berpengalaman menangani dukungan teknis, jaringan, serta membangun antarmuka aplikasi enterprise yang modern dan andal.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#contact" class="btn btn-primary" data-i18n="hero.ctaContact">Hubungi Saya</a>
+            <a href="assets/CV-Rival-Dinalis.pdf" class="btn btn-outline" download data-i18n="hero.ctaCv">Unduh CV</a>
+          </div>
+          <div class="hero-meta reveal">
+            <a class="meta-link" href="mailto:rivaldinalis1@gmail.com" aria-label="Email">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>rivaldinalis1@gmail.com</span>
+            </a>
+            <a class="meta-link" href="https://linkedin.com/in/rivaldinalis" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+              <span>linkedin.com/in/rivaldinalis</span>
+            </a>
+            <span class="meta-link">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.2a7 7 0 1 1 14 0c0 5-7 11.2-7 11.2z"/><circle cx="12" cy="10" r="2.7"/></svg>
+              <span data-i18n="hero.location">Padang / Batam, Indonesia</span>
+            </span>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-card">
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <div class="portrait-wrap">
+              <img src="assets/profile.jpg" alt="Foto profil Rival Dinalis" class="portrait" width="800" height="1000" fetchpriority="high">
+            </div>
+            <div class="portrait-badge badge-top">
+              <span class="badge-num">3.52</span>
+              <span class="badge-label">IPK / GPA</span>
+            </div>
+            <div class="portrait-badge badge-bottom">
+              <span class="badge-dot"></span>
+              <span class="badge-label" data-i18n="hero.badgeAvail">Siap berkontribusi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll ke bawah">
+        <span class="scroll-mouse"><span class="scroll-wheel"></span></span>
+        <span data-i18n="hero.scroll">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="about.eyebrow">Tentang Saya</span></p>
+          <h2 class="section-title" data-i18n-html="about.title">Membangun solusi yang <span class="text-gradient">andal &amp; bermakna</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p data-i18n="about.p1">
+              Saya adalah lulusan Sarjana Terapan (D4) Teknologi Rekayasa Perangkat Lunak dari Politeknik Negeri Padang dengan IPK 3,52/4,00, serta memiliki latar belakang kejuruan Teknik Komputer dan Jaringan.
+            </p>
+            <p data-i18n="about.p2">
+              Saya memadukan dua kekuatan: pengelolaan infrastruktur TI (dukungan teknis, jaringan, administrasi sistem, dan keamanan data) serta pengembangan aplikasi web modern. Terbiasa bekerja dalam tim lintas fungsi, berpikir analitis, dan berkomunikasi dengan jelas untuk menghadirkan solusi yang efektif.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <span class="highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/></svg>
+                </span>
+                <div>
+                  <h3 data-i18n="about.h1t">IT Infrastructure</h3>
+                  <p data-i18n="about.h1d">Support, jaringan, &amp; administrasi sistem</p>
+                </div>
+              </div>
+              <div class="highlight">
+                <span class="highlight-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+                </span>
+                <div>
+                  <h3 data-i18n="about.h2t">Web Development</h3>
+                  <p data-i18n="about.h2d">Front-end modern &amp; aplikasi enterprise</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-cards reveal">
+            <div class="info-card">
+              <span class="info-label" data-i18n="about.nameLabel">Nama</span>
+              <span class="info-value">Rival Dinalis</span>
+            </div>
+            <div class="info-card">
+              <span class="info-label" data-i18n="about.locLabel">Domisili</span>
+              <span class="info-value" data-i18n="about.locValue">Padang / Batam, Indonesia</span>
+            </div>
+            <div class="info-card">
+              <span class="info-label" data-i18n="about.eduLabel">Pendidikan</span>
+              <span class="info-value">D4 Teknologi Rekayasa Perangkat Lunak</span>
+            </div>
+            <div class="info-card">
+              <span class="info-label" data-i18n="about.focusLabel">Fokus</span>
+              <span class="info-value" data-i18n="about.focusValue">IT Support, System Admin &amp; Web Development</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow-line"></span><span data-i18n="skills.eyebrow">Keahlian</span><span class="eyebrow-line"></span></p>
+          <h2 class="section-title" data-i18n-html="skills.title">Kompetensi yang saya <span class="text-gradient">kuasai</span></h2>
+          <p class="section-lead" data-i18n="skills.lead">Kombinasi kemampuan infrastruktur TI dan pengembangan perangkat lunak untuk menghadirkan solusi end-to-end.</p>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg>
+            </div>
+            <h3 data-i18n="skills.g1">IT Support &amp; Infrastruktur</h3>
+            <div class="tags">
+              <span class="tag">IT Support</span>
+              <span class="tag">Troubleshooting PC/Hardware</span>
+              <span class="tag">Windows OS</span>
+              <span class="tag">Printer &amp; Periferal</span>
+              <span class="tag" data-i18n="skills.tagBackup">Backup &amp; Recovery</span>
+              <span class="tag" data-i18n="skills.tagAccess">Manajemen Akses User</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><path d="M6 6h.01M6 18h.01"/></svg>
+            </div>
+            <h3 data-i18n="skills.g2">Jaringan &amp; Sistem</h3>
+            <div class="tags">
+              <span class="tag">LAN / WLAN</span>
+              <span class="tag">TCP/IP</span>
+              <span class="tag">MikroTik RouterOS</span>
+              <span class="tag">Cisco</span>
+              <span class="tag">Network Security</span>
+              <span class="tag">Linux Dasar</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/><path d="m14 4-4 16"/></svg>
+            </div>
+            <h3 data-i18n="skills.g3">Web &amp; Software Development</h3>
+            <div class="tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript (ES6+)</span>
+              <span class="tag">PHP / Laravel</span>
+              <span class="tag">Tailwind CSS</span>
+              <span class="tag">Flutter (Dart)</span>
+              <span class="tag">Python</span>
+            </div>
+          </div>
+          <div class="skill-card reveal">
+            <div class="skill-card-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><ellipse cx="12" cy="5" rx="8" ry="2.5"/><path d="M4 5v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5V5"/><path d="M4 12v7c0 1.4 3.6 2.5 8 2.5s8-1.1 8-2.5v-7"/></svg>
+            </div>
+            <h3 data-i18n="skills.g4">Data, Tools &amp; Metode</h3>
+            <div class="tags">
+              <span class="tag">MySQL</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">REST API</span>
+              <span class="tag">Git &amp; GitHub</span>
+              <span class="tag">Figma</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">Agile / Scrum</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="exp.eyebrow">Pengalaman</span></p>
+          <h2 class="section-title" data-i18n-html="exp.title">Perjalanan <span class="text-gradient">profesional</span></h2>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date" data-i18n="exp.d1">2026 &mdash; Sekarang</p>
+                  <h3 class="timeline-role">Networking and Hardware Support Intern</h3>
+                  <p class="timeline-company">PT Persero Batam <span class="timeline-loc" data-i18n="exp.l1">(Program MagangHub Kemnaker Batch 2)</span></p>
+                </div>
+                <span class="timeline-badge" data-i18n="exp.b1">Magang</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="exp.d1a">Menangani operasional IT Support harian: pemeliharaan hardware (PC/komputer), printer, dan konektivitas jaringan.</li>
+                <li data-i18n="exp.d1b">Melakukan troubleshooting OS Windows, pengelolaan hak akses pengguna, serta pemantauan keamanan jaringan.</li>
+                <li data-i18n="exp.d1c">Mengelola prosedur backup dan pemulihan data secara berkala untuk menjaga integritas data perusahaan.</li>
+                <li data-i18n="exp.d1d">Menyusun dokumentasi konfigurasi sistem dan prosedur teknis sebagai rujukan tim TI.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date" data-i18n="exp.d2">Agu 2025 &mdash; Des 2025</p>
+                  <h3 class="timeline-role">Front-End Developer Intern</h3>
+                  <p class="timeline-company">PT Unzyp Solusi Teknologi <span class="timeline-loc">Jakarta Selatan</span></p>
+                </div>
+                <span class="timeline-badge" data-i18n="exp.b1">Magang</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="exp.d2a">Mengembangkan antarmuka (UI) responsif untuk aplikasi manajemen risiko enterprise (RIMA &mdash; PT Telkom Metra) dalam tim Agile/Scrum.</li>
+                <li data-i18n="exp.d2b">Membangun modul visualisasi data (grafik interaktif, tabel kompleks, dashboard) dengan JavaScript, Tailwind CSS, dan integrasi REST API.</li>
+                <li data-i18n="exp.d2c">Berkolaborasi dengan Backend Developer, UI/UX Designer, dan Project Manager menggunakan Git untuk version control.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-marker"><span class="timeline-dot"></span></div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date" data-i18n="exp.d3">Apr 2021 &mdash; Jun 2021</p>
+                  <h3 class="timeline-role" data-i18n="exp.r3">Teknisi Komputer &amp; Jaringan (PKL)</h3>
+                  <p class="timeline-company">J-BROS Computer <span class="timeline-loc">Padang</span></p>
+                </div>
+                <span class="timeline-badge badge-muted">PKL</span>
+              </div>
+              <ul class="timeline-list">
+                <li data-i18n="exp.d3a">Melakukan instalasi, perakitan, dan pengujian fungsionalitas PC sebelum serah terima ke pengguna.</li>
+                <li data-i18n="exp.d3b">Menangani troubleshooting perangkat keras/jaringan nirkabel serta preventive maintenance berkala.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <p class="eyebrow eyebrow--center"><span class="eyebrow-line"></span><span data-i18n="proj.eyebrow">Proyek</span><span class="eyebrow-line"></span></p>
+          <h2 class="section-title" data-i18n-html="proj.title">Proyek <span class="text-gradient">unggulan</span></h2>
+          <p class="section-lead" data-i18n="proj.lead">Beberapa pekerjaan nyata yang pernah saya kerjakan, dari aplikasi enterprise hingga infrastruktur TI.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+              </div>
+              <span class="project-label" data-i18n="proj.p1label">Enterprise Web App</span>
+            </div>
+            <h3 class="project-title">Risk Management (RIMA) &mdash; PT Telkom Metra</h3>
+            <p class="project-desc" data-i18n="proj.p1desc">Platform web untuk identifikasi, analisis, mitigasi, dan pemantauan risiko perusahaan. Saya berkontribusi pada sisi front-end dalam tim Agile.</p>
+            <ul class="project-points">
+              <li data-i18n="proj.p1a"><strong>Forecast Currency Exchange:</strong> grafik interaktif, filter dinamis, kalkulasi eksposur, ekspor PDF.</li>
+              <li data-i18n="proj.p1b"><strong>Fault Tree Analysis:</strong> diagram pohon interaktif (Treant.js + SVG) dengan ekspor PNG/PDF.</li>
+              <li data-i18n="proj.p1c"><strong>AR Aging Report:</strong> tabel kompleks (sticky header/freeze panes), filter AJAX, ekspor Excel.</li>
+              <li data-i18n="proj.p1d"><strong>Dashboard Redesign:</strong> relayout berbasis CSS Grid, responsif, optimasi rendering data REST API.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Laravel Blade</span><span class="tag">JavaScript</span><span class="tag">Tailwind CSS</span><span class="tag">amCharts</span><span class="tag">REST API</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/><circle cx="12" cy="12" r="4"/></svg>
+              </div>
+              <span class="project-label" data-i18n="proj.p2label">Infrastruktur TI</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj.p2title">Operasional Infrastruktur &amp; Keamanan Sistem TI</h3>
+            <p class="project-desc" data-i18n="proj.p2desc">Pengelolaan dan pengamanan infrastruktur TI perusahaan untuk menjaga operasional harian tetap stabil dan aman.</p>
+            <ul class="project-points">
+              <li data-i18n="proj.p2a">Pemeliharaan jaringan LAN/Wi-Fi, PC, printer, dan sistem operasi untuk mendukung zero downtime.</li>
+              <li data-i18n="proj.p2b">Troubleshooting hardware, software, dan konektivitas jaringan secara sistematis.</li>
+              <li data-i18n="proj.p2c">Manajemen akses pengguna, pembaruan antivirus, dan backup data terjadwal.</li>
+              <li data-i18n="proj.p2d">Dokumentasi topologi, konfigurasi, dan log penyelesaian masalah.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Windows</span><span class="tag">LAN/Wi-Fi</span><span class="tag">MikroTik</span><span class="tag">Network Security</span><span class="tag">IT Support</span>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <div class="project-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+              </div>
+              <span class="project-label" data-i18n="proj.p3label">Riset Akademik</span>
+            </div>
+            <h3 class="project-title" data-i18n="proj.p3title">Analisis Sentimen (Machine Learning)</h3>
+            <p class="project-desc" data-i18n="proj.p3desc">Proyek penelitian akademik untuk menganalisis sentimen umpan balik pengguna menggunakan pendekatan Machine Learning.</p>
+            <ul class="project-points">
+              <li data-i18n="proj.p3a">Perancangan dan pengembangan model analisis sentimen terhadap data umpan balik pengguna.</li>
+              <li data-i18n="proj.p3b">Pengolahan data dan evaluasi model untuk menghasilkan insight yang terukur.</li>
+            </ul>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Machine Learning</span><span class="tag" data-i18n="proj.tagData">Analisis Data</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTS -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="edu.eyebrow">Pendidikan &amp; Sertifikasi</span></p>
+          <h2 class="section-title" data-i18n-html="edu.title">Latar belakang <span class="text-gradient">akademik</span></h2>
+        </div>
+        <div class="edu-grid">
+          <div class="edu-col reveal">
+            <h3 class="col-title" data-i18n="edu.colEdu">Pendidikan</h3>
+            <div class="edu-card">
+              <span class="edu-year">2022 &mdash; 2026</span>
+              <h4>Politeknik Negeri Padang</h4>
+              <p class="edu-major" data-i18n="edu.major1">D4 Teknologi Rekayasa Perangkat Lunak</p>
+              <p class="edu-note" data-i18n="edu.note1">Jurusan Teknologi Informasi &bull; IPK 3,52 / 4,00</p>
+            </div>
+            <div class="edu-card">
+              <span class="edu-year">2019 &mdash; 2022</span>
+              <h4>SMK Negeri 1 Sijunjung</h4>
+              <p class="edu-major" data-i18n="edu.major2">Teknik Komputer dan Jaringan</p>
+              <p class="edu-note" data-i18n="edu.note2">Fokus: LAN, Mikrotik RouterOS, Perakitan PC, Cisco</p>
+            </div>
+          </div>
+          <div class="edu-col reveal">
+            <h3 class="col-title" data-i18n="edu.colCert">Sertifikasi &amp; Pelatihan</h3>
+            <div class="cert-card">
+              <div class="cert-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="5"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="edu.c1t">Uji Kompetensi Keahlian (UKK) &mdash; TKJ</h4>
+                <p data-i18n="edu.c1d">SMK N 1 Sijunjung &amp; Proactive Brainmatics Indonesia &bull; Mei 2022</p>
+                <span class="cert-pill" data-i18n="edu.c1p">Sangat Kompeten &bull; 94/100</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <div class="cert-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="5"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="edu.c2t">Sertifikat PKL &mdash; Software Development</h4>
+                <p data-i18n="edu.c2d">PT Unzyp Solusi Teknologi &bull; Desember 2025</p>
+                <span class="cert-pill" data-i18n="edu.c2p">Hasil: Baik</span>
+              </div>
+            </div>
+            <div class="cert-card">
+              <div class="cert-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="5"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/></svg>
+              </div>
+              <div>
+                <h4 data-i18n="edu.c3t">Sertifikat PKL &mdash; Teknik Komputer &amp; Jaringan</h4>
+                <p data-i18n="edu.c3d">J-BROS Computer Padang &bull; Juni 2021</p>
+                <span class="cert-pill" data-i18n="edu.c3p">Predikat: Amat Baik / Baik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <div class="contact-text">
+            <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="contact.eyebrow">Kontak</span></p>
+            <h2 class="section-title" data-i18n-html="contact.title">Mari <span class="text-gradient">terhubung</span></h2>
+            <p class="contact-desc" data-i18n="contact.desc">Saya terbuka untuk peluang kerja, kolaborasi, maupun diskusi seputar IT Support, infrastruktur, dan pengembangan web. Jangan ragu untuk menghubungi saya.</p>
+          </div>
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:rivaldinalis1@gmail.com">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m22 7-8.97 6.3a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">Email</span>
+                <span class="contact-value">rivaldinalis1@gmail.com</span>
+              </div>
+            </a>
+            <a class="contact-card" href="https://linkedin.com/in/rivaldinalis" target="_blank" rel="noopener noreferrer">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.36V9h3.41v1.56h.05c.47-.9 1.64-1.85 3.37-1.85 3.61 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+              </div>
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/rivaldinalis</span>
+              </div>
+            </a>
+            <div class="contact-card">
+              <div class="contact-card-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11.2a7 7 0 1 1 14 0c0 5-7 11.2-7 11.2z"/><circle cx="12" cy="10" r="2.7"/></svg>
+              </div>
+              <div>
+                <span class="contact-label" data-i18n="contact.locLabel">Lokasi</span>
+                <span class="contact-value" data-i18n="contact.locValue">Padang / Batam, Indonesia</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p class="footer-brand"><span class="brand-mark brand-mark--sm">RD</span> Rival Dinalis</p>
+      <p class="footer-copy">&copy; <span id="year"></span> Rival Dinalis. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></p>
+      <a class="to-top" href="#home" aria-label="Kembali ke atas">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m18 15-6-6-6 6"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
